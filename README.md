@@ -20,8 +20,8 @@ Add to `networks.json`:
 {
   "robinhood": {
     "chainId": 4663,
-    "address": "<PrizePool>",
-    "startBlock": "<deploy_block>"
+    "address": "0x14e5004a757a85439fc379c8acd5b3b3cdf47344",
+    "startBlock": 8664950
   }
 }
 ```
