@@ -1,0 +1,18 @@
+# HoodBet $HOOD token extension (merge into pt-v5-subgraph schema)
+
+type HoodTokenBalance @entity {
+  id: Bytes!
+  balance: BigInt!
+  tier: String!
+  updatedAt: BigInt!
+}
+
+type HoodTokenTransfer @entity {
+  id: Bytes!
+  from: Bytes!
+  to: Bytes!
+  value: BigInt!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
