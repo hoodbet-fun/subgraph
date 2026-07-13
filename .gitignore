@@ -15,3 +15,11 @@ build
 tests/.bin/
 
 .DS_Store
+
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
