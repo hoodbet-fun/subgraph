@@ -1,4 +1,17 @@
-node_modules/
-build/
-generated/
-.env
+node_modules
+.history
+
+yarn.error
+
+subgraph.*.yaml
+!subgraph.template.yaml
+
+networks/local.json
+generated
+generated/schema.ts
+build
+
+# Matchstick binaries
+tests/.bin/
+
+.DS_Store

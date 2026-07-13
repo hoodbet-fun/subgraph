@@ -1,0 +1,23 @@
+{
+  "network": "optimism",
+  "twabController": {
+    "address": "0xcb0672de558ad8f122c0e081f0d35480ab3be167",
+    "startBlock": "118900000"
+  },
+  "prizePool": {
+    "address": "0xf35fe10ffd0a9672d0095c435fd8767a7fe29b55",
+    "startBlock": "118900000"
+  },
+  "tpdaLiquidationPairFactory": {
+    "address": "0x80f86691632d9863e6bcaa472e5c34574f77c7d1",
+    "startBlock": "118900000"
+  },
+  "tpdaLiquidationRouter": {
+    "address": "0x7766b5e6839a1a218fc861b0810c504490876136",
+    "startBlock": "118900000"
+  },
+  "prizeVaultFactory": {
+    "address": "0xf0f151494658bae060034c8f4f199f74910ea806",
+    "startBlock": "118900000"
+  }
+}

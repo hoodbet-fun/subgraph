@@ -1,0 +1,23 @@
+{
+  "network": "arbitrum-sepolia",
+  "twabController": {
+    "address": "0xaa465df2af3f5370b47c2b56219b4639182e5b16",
+    "startBlock": "48888000"
+  },
+  "prizePool": {
+    "address": "0x51211a6b7aa15b3f1063f151ec3343898cd7bd75",
+    "startBlock": "48888000"
+  },
+  "tpdaLiquidationPairFactory": {
+    "address": "0xe098c4340329f0b0b72eb25e193a70eadb2499f7",
+    "startBlock": "48888000"
+  },
+  "tpdaLiquidationRouter": {
+    "address": "0xb420f83c5936762e6fe0ceef16440df83479d3b7",
+    "startBlock": "48888000"
+  },
+  "prizeVaultFactory": {
+    "address": "0x8895efb4299bce2c7e4a5c434c49534bb357bdbc",
+    "startBlock": "48888000"
+  }
+}

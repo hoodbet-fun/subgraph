@@ -1,0 +1,23 @@
+{
+  "network": "optimism-sepolia",
+  "twabController": {
+    "address": "0x7d332b962726b74514f624ade6f6bafebbb7082a",
+    "startBlock": "22876000"
+  },
+  "prizePool": {
+    "address": "0xfcec514ec34e84e2a7fcf0ae3170f15b7e8a5596",
+    "startBlock": "22876000"
+  },
+  "tpdaLiquidationPairFactory": {
+    "address": "0x966a8c9bc98c385c98751ece749f3fb570890dd4",
+    "startBlock": "22876000"
+  },
+  "tpdaLiquidationRouter": {
+    "address": "0x3f4da404973d2d7ddbfcfd05ffde9361ee8895b1",
+    "startBlock": "22876000"
+  },
+  "prizeVaultFactory": {
+    "address": "0xe0d1033baab5fee08ffcf3cb120db953a60a05e4",
+    "startBlock": "22876000"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "network": "robinhood-mainnet",
+  "twabController": {
+    "address": "0x534eb000af980efe5dc8f7b1b579c3c4baf87942",
+    "startBlock": "8664950"
+  },
+  "prizePool": {
+    "address": "0x14e5004a757a85439fc379c8acd5b3b3cdf47344",
+    "startBlock": "8664950"
+  },
+  "tpdaLiquidationPairFactory": {
+    "address": "0x00049fce2de06310805693b00b63755ca6b22fe7",
+    "startBlock": "8664950"
+  },
+  "tpdaLiquidationRouter": {
+    "address": "0xed291bd7ab47d82361f0cbdacbbae0347c530184",
+    "startBlock": "8664950"
+  },
+  "prizeVaultFactory": {
+    "address": "0xa81b8281586115a228763a584734325beb71e5c2",
+    "startBlock": "8664950"
+  }
+}
